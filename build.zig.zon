@@ -1,6 +1,6 @@
 .{
     .name = .xmake_tools,
-    .version = "0.0.0",
+    .version = "0.0.1",
     .fingerprint = 0xc568549a59eebea8,
     .minimum_zig_version = "0.17.1",
     .dependencies = .{
