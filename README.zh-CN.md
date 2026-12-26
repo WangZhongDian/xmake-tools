@@ -14,12 +14,12 @@ Zig 模块、自动配置 include/链接参数，并直接返回 `*std.Build.Mod
 
 ## 安装
 
-在 `build.zig.zon` 中添加依赖：
+在 `build.zig.zon` 中添加依赖（将 `v0.0.1` 替换为任意已发布版本标签）：
 
 ```zig
 .dependencies = .{
     .xmake_tools = .{
-        .url = "https://github.com/WangZhongDian/xmake-tools/archive/refs/heads/main.tar.gz",
+        .url = "https://github.com/WangZhongDian/xmake-tools/archive/refs/tags/v0.0.1.tar.gz",
         .hash = "...", // 由 `zig fetch --save` 生成
     },
 },
@@ -32,6 +32,12 @@ Zig 模块、自动配置 include/链接参数，并直接返回 `*std.Build.Mod
 ```
 
 可用以下命令生成 hash 并自动写入：
+
+```sh
+zig fetch --save https://github.com/WangZhongDian/xmake-tools/archive/refs/tags/v0.0.1.tar.gz
+```
+
+如果希望使用 `main` 分支的最新开发版本：
 
 ```sh
 zig fetch --save https://github.com/WangZhongDian/xmake-tools/archive/refs/heads/main.tar.gz

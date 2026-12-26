@@ -16,12 +16,12 @@ directly from Zig.
 
 ## Installation
 
-Add the package to `build.zig.zon`:
+Add the package to `build.zig.zon` (replace `v0.0.1` with any released tag):
 
 ```zig
 .dependencies = .{
     .xmake_tools = .{
-        .url = "https://github.com/WangZhongDian/xmake-tools/archive/refs/heads/main.tar.gz",
+        .url = "https://github.com/WangZhongDian/xmake-tools/archive/refs/tags/v0.0.1.tar.gz",
         .hash = "...", // printed by `zig fetch --save`
     },
 },
@@ -34,6 +34,12 @@ Or with a local path during development:
 ```
 
 Fetch the hash once with:
+
+```sh
+zig fetch --save https://github.com/WangZhongDian/xmake-tools/archive/refs/tags/v0.0.1.tar.gz
+```
+
+To use the latest development version from `main` instead:
 
 ```sh
 zig fetch --save https://github.com/WangZhongDian/xmake-tools/archive/refs/heads/main.tar.gz
